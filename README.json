@@ -863,7 +863,7 @@
             "open_issues": 2,
             "owner": "layumi",
             "repo": "Vehicle_reID-Collection",
-            "stars": 519,
+            "stars": 518,
             "topics": [
               "awesome",
               "awesome-list",
@@ -927,7 +927,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:10:18.121Z",
+    "last_updated": "2026-12-02T13:16:28.200Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Vehicle Re-identification",
